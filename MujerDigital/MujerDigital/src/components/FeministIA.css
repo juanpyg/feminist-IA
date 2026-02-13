@@ -1,0 +1,270 @@
+.feminist-ia-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+}
+
+.feminist-ia-content {
+  flex: 1;
+  padding-top: 80px;
+  padding-bottom: 60px;
+  margin-top: 70px;
+}
+
+.ai-chat-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.ai-question-title {
+  font-size: 3rem;
+  font-weight: 400;
+  color: var(--dark);
+  text-align: center;
+  margin-bottom: 30px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  line-height: 1.2;
+}
+
+.ai-question-title span {
+  text-decoration: underline;
+  text-decoration-color: var(--teal);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 8px;
+}
+
+.ai-disclaimer {
+  font-size: 0.9rem;
+  color: #6c757d;
+  text-align: center;
+  margin-bottom: 40px;
+  font-weight: 300;
+}
+
+.responses-container {
+  margin-bottom: 30px;
+  max-height: 60vh;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+.responses-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.responses-container::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.responses-container::-webkit-scrollbar-thumb {
+  background: var(--teal);
+  border-radius: 10px;
+}
+
+.response-card {
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.user-question {
+  color: var(--dark);
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.user-question strong {
+  color: var(--purple-dark);
+}
+
+.ai-answer {
+  color: var(--dark);
+}
+
+.answer-content {
+  margin-bottom: 20px;
+  line-height: 1.8;
+}
+
+.answer-paragraph {
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+}
+
+.answer-heading {
+  display: block;
+  font-size: 1.1rem;
+  color: var(--purple-dark);
+  margin: 15px 0 10px 0;
+  font-weight: 600;
+}
+
+.answer-bullet {
+  margin: 8px 0;
+  padding-left: 10px;
+  font-size: 0.95rem;
+}
+
+.sources-section {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #dee2e6;
+}
+
+.sources-title {
+  color: var(--dark);
+  font-size: 0.95rem;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.sources-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.source-item {
+  color: #6c757d;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.source-item::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--teal);
+  font-weight: bold;
+}
+
+.loading-indicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 30px;
+  color: var(--purple-dark);
+  font-size: 0.95rem;
+}
+
+.spinner {
+  width: 20px;
+  height: 20px;
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid var(--teal);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.ai-input-form {
+  margin-top: 30px;
+  position: sticky;
+  bottom: 0;
+  background-color: white;
+  padding-top: 20px;
+}
+
+.ai-input-group {
+  width: 100%;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.ai-input {
+  border: none;
+  padding: 18px 20px;
+  font-size: 1rem;
+  border-radius: 12px 0 0 12px;
+  background-color: white;
+}
+
+.ai-input:focus {
+  border: none;
+  box-shadow: none;
+  background-color: white;
+}
+
+.ai-input:disabled {
+  background-color: #f8f9fa;
+  cursor: not-allowed;
+}
+
+.ai-input::placeholder {
+  color: #adb5bd;
+  font-weight: 300;
+}
+
+.ai-send-button {
+  background-color: var(--purple-dark);
+  border: none;
+  padding: 18px 25px;
+  border-radius: 0 12px 12px 0;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.ai-send-button:hover:not(:disabled) {
+  background-color: var(--purple);
+  color: white;
+}
+
+.ai-send-button:disabled {
+  background-color: #e9ecef;
+  color: #adb5bd;
+  cursor: not-allowed;
+}
+
+.ai-send-button i {
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .ai-question-title {
+    font-size: 2rem;
+  }
+  
+  .ai-disclaimer {
+    font-size: 0.85rem;
+    padding: 0 20px;
+  }
+  
+  .response-card {
+    padding: 20px;
+  }
+  
+  .ai-input {
+    padding: 15px 18px;
+    font-size: 0.95rem;
+  }
+  
+  .ai-send-button {
+    padding: 15px 20px;
+  }
+  
+  .feminist-ia-content {
+    padding-top: 60px;
+    padding-bottom: 40px;
+  }
+  
+  .responses-container {
+    max-height: 50vh;
+  }
+}
+

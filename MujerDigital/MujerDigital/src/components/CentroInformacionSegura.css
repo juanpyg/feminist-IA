@@ -1,0 +1,248 @@
+.centro-info-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f8f9fa;
+}
+
+.centro-info-content {
+  flex: 1;
+  padding-top: 100px;
+  padding-bottom: 60px;
+  margin-top: 70px;
+}
+
+.centro-info-header {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 30px 0;
+}
+
+.centro-info-title {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: var(--purple-dark);
+  margin-bottom: 15px;
+}
+
+.centro-info-subtitle {
+  font-size: 1.1rem;
+  color: #6c757d;
+  margin: 0;
+}
+
+.centro-info-tabs {
+  margin-bottom: 30px;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.centro-info-tabs .nav-link {
+  color: #6c757d;
+  font-weight: 500;
+  padding: 15px 25px;
+  border: none;
+  border-bottom: 3px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.centro-info-tabs .nav-link:hover {
+  color: var(--teal);
+  border-bottom-color: var(--teal);
+  background-color: transparent;
+}
+
+.centro-info-tabs .nav-link.active {
+  color: var(--teal);
+  background-color: transparent;
+  border-bottom-color: var(--teal);
+  font-weight: 600;
+}
+
+/* Sección de Ver Documentos */
+.documents-section {
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.documents-count {
+  color: #6c757d;
+  font-size: 0.95rem;
+  padding-top: 8px;
+}
+
+.document-card {
+  height: 100%;
+  border: 1px solid #e9ecef;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.document-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  border-color: var(--teal);
+}
+
+.document-icon {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.document-icon i {
+  font-size: 3rem;
+  color: var(--teal);
+}
+
+.document-name {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--dark);
+  margin-bottom: 15px;
+  word-break: break-word;
+  min-height: 48px;
+}
+
+.document-info {
+  margin-bottom: 15px;
+}
+
+.document-detail {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+.document-detail i {
+  color: var(--purple-dark);
+  width: 20px;
+}
+
+.document-status {
+  margin-bottom: 15px;
+}
+
+.document-actions {
+  background-color: #f8f9fa;
+  border-top: 1px solid #e9ecef;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.no-documents {
+  text-align: center;
+  padding: 60px 20px;
+  color: #6c757d;
+}
+
+.no-documents i {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  color: #dee2e6;
+}
+
+.no-documents p {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+/* Sección de Subir Documentos */
+.upload-section {
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.upload-card {
+  border: none;
+  box-shadow: none;
+}
+
+.upload-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--purple-dark);
+  margin-bottom: 15px;
+}
+
+.upload-title i {
+  color: var(--teal);
+}
+
+.upload-description {
+  color: #6c757d;
+  line-height: 1.8;
+  margin-bottom: 30px;
+  font-size: 1rem;
+}
+
+.file-preview {
+  background-color: #f8f9fa;
+  border: 2px dashed var(--teal);
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.file-preview-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: var(--dark);
+  font-weight: 500;
+}
+
+.file-preview-content i {
+  font-size: 1.5rem;
+  color: var(--teal);
+}
+
+.file-size {
+  color: #6c757d;
+  font-weight: normal;
+}
+
+.upload-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.upload-actions .btn {
+  flex: 1;
+}
+
+@media (max-width: 768px) {
+  .centro-info-title {
+    font-size: 2rem;
+  }
+  
+  .centro-info-subtitle {
+    font-size: 1rem;
+  }
+  
+  .documents-section,
+  .upload-section {
+    padding: 20px;
+  }
+  
+  .upload-actions {
+    flex-direction: column;
+  }
+  
+  .document-actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .document-actions .btn {
+    width: 100%;
+  }
+}
+
